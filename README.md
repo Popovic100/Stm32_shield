@@ -6,7 +6,7 @@
 
 | Verzija | Status | Opis |
 |---|---|---|
-| [**V1.0**](v1.0/) | projektovana i simulirana | prva verzija, 4 sloja, 120 × 80 mm |
+| **V1.0** | projektovana i simulirana | prva verzija, 4 sloja, 120 × 80 mm |
 | **V2.0** | u izradi | – |
 
 Detaljan opis, blok dijagram i rezultati simulacija nalaze se u folderu svake verzije.
